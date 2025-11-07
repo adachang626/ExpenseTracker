@@ -37,6 +37,9 @@ ExpenseTracker/ ├── Expenses.API/ # ASP.NET Core Web API ├── Expense
 
 The app will run at: http://localhost:4200
 
+Screenshot
+![Screenshot](https://github.com/user-attachments/assets/a46b92d2-b370-47dc-9d43-023aa538fefb)
+
 ---
 ## 📚 Acknowledgement
 
